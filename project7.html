@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Style Guide</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { margin: 0; font: 1rem/1.6 Arial, sans-serif; color: #24324a; background: #f2f6fb; }
+    h1 { color: #173b6c; letter-spacing: .04em; }
+    .note { border-left: .3rem solid #f29f05; padding: 1rem; background: #fff7df; }
+    /* style.css — external stylesheet */
+.page { width: min(88%, 52rem); margin: 3rem auto; }
+.intro { font-size: 1.15rem; text-align: center; }
+.note { border-radius: .75rem; box-shadow: 0 .4rem 1rem #173b6c22; }
+.note h2 { color: #a45500; font-family: Georgia, serif; }
+.sample { color: #315b86; font-weight: 700; text-decoration: underline; }
+
+ 
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1 style="text-align:center">CSS in Three Places</h1>
+    <p class="intro">Inline, internal, and external CSS can work together.</p>
+    <section class="note">
+      <h2>One page, three style sources</h2>
+      <p>Internal CSS styles the page; external CSS styles this card.</p>
+      <p class="sample">Color, spacing, font size, and line height use CSS values.</p>
+    </section>
+  </main>
+</body>
+</html>
