@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chitkara Campus News</title>
+  <link rel="stylesheet" href="news.css">
+  <style>
+    * {
+  box-sizing: border-box;
+}
+
+:root {
+  font-size: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #202a36;
+  background: #f5f6f7;
+}
+
+body {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.site-header {
+  background: #153e5c;
+  color: #fff;
+}
+
+.header-inner {
+  width: min(88vw, 72rem);
+  min-height: 5rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.brand {
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+}
+
+.brand span {
+  display: block;
+  color: #d5e3eb;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.3rem;
+}
+
+nav a,
+.site-footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav a:hover,
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.page-shell {
+  width: min(88vw, 72rem);
+  margin: 2.5rem auto;
+}
+
+.lead-story {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: stretch;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #e7edf0;
+}
+
+.lead-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.section-label {
+  margin: 0 0 0.5rem;
+  color: #b05635;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.lead-story h1 {
+  max-width: 12ch;
+  margin: 0;
+  color: #153e5c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 4.5vw, 3.7rem);
+  line-height: 1.08;
+}
+
+.lead-summary {
+  max-width: 42ch;
+  margin: 1rem 0 1.4rem;
+  color: #516170;
+  font-size: 1.05rem;
+}
+
+.read-link,
+.story-copy a {
+  color: #153e5c;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.read-link:hover,
+.story-copy a:hover {
+  text-decoration: underline;
+}
+
+.lead-story > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 22rem;
+  object-fit: cover;
+}
+
+.latest-section {
+  margin-top: 3rem;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: #153e5c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+.heading-note {
+  margin: 0 0 0.3rem;
+  color: #647484;
+  font-size: 0.92rem;
+}
+
+.story-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+.story-card {
+  flex: 1 1 18rem;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e0e5e9;
+  border-radius: 0.85rem;
+  background: #fff;
+  box-shadow: 0 0.5rem 1.3rem rgb(24 40 59 / 7%);
+}
+
+.story-card img {
+  display: block;
+  width: 100%;
+  height: 13rem;
+  object-fit: cover;
+}
+
+.story-copy {
+  padding: 1.15rem 1.25rem 1.4rem;
+}
+
+.story-copy h3 {
+  margin: 0 0 0.45rem;
+  color: #202a36;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+
+.story-copy > p:not(.section-label) {
+  min-height: 3.2em;
+  margin: 0 0 0.9rem;
+  color: #5c6b78;
+}
+
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.3rem 6vw;
+  color: #e3edf2;
+  background: #153e5c;
+  font-size: 0.9rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 48rem) {
+  .header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1rem 0;
+  }
+
+  nav {
+    gap: 0.9rem;
+  }
+
+  .page-shell {
+    width: 90vw;
+    margin: 1.25rem auto;
+  }
+
+  .lead-story {
+    grid-template-columns: 1fr;
+  }
+
+  .lead-story > img {
+    grid-row: 1;
+    min-height: 16rem;
+    max-height: 22rem;
+  }
+
+  .lead-copy {
+    grid-row: 2;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .story-card {
+    flex-basis: 16rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .brand {
+    font-size: 1rem;
+  }
+
+  nav {
+    gap: 0.7rem;
+    font-size: 0.9rem;
+  }
+
+  .lead-story > img {
+    min-height: 13rem;
+  }
+
+  .lead-copy {
+    padding: 1.35rem;
+  }
+
+  .story-list {
+    flex-direction: column;
+  }
+
+  .story-card {
+    flex-basis: auto;
+  }
+
+  .story-card img {
+    height: 12rem;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 1rem 5vw;
+  }
+}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">CHITKARA <span>CAMPUS NEWS</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#latest">Latest</a>
+        <a href="#campus">Campus</a>
+        <a href="#sports">Sports</a>
+        <a href="#technology">Technology</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="page-shell">
+    <section class="lead-story" aria-labelledby="lead-title">
+      <div class="lead-copy">
+        <p class="section-label">CAMPUS</p>
+        <h1 id="lead-title">A greener campus welcomes everyone</h1>
+        <p class="lead-summary">
+          A look at the gardens and green spaces around Chitkara University.
+        </p>
+        <a class="read-link" href="#campus">
+          Explore campus stories <span aria-hidden="true">→</span>
+        </a>
+      </div>
+      <img
+        src="assets/campus-greenery.jpg"
+        alt="Chitkara University sign surrounded by gardens"
+      >
+    </section>
+
+    <section id="latest" class="latest-section" aria-labelledby="latest-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-label">FROM AROUND CAMPUS</p>
+          <h2 id="latest-title">Latest stories</h2>
+        </div>
+        <p class="heading-note">People, events, sport, and technology</p>
+      </div>
+
+      <div class="story-list">
+        <article id="sports" class="story-card">
+          <img
+            src="assets/campus-sports.png"
+            alt="Students playing table tennis at a campus sports event"
+          >
+          <div class="story-copy">
+            <p class="section-label">SPORTS</p>
+            <h3>Table tennis brings students together</h3>
+            <p>Students meet on the court for fast rallies and friendly competition.</p>
+            <a href="#sports">Read story <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article id="events" class="story-card">
+          <img
+            src="assets/campus-event-dj.jpg"
+            alt="DJ performs at a campus event under red lights"
+          >
+          <div class="story-copy">
+            <p class="section-label">CAMPUS EVENTS</p>
+            <h3>Music lights up a campus evening</h3>
+            <p>A DJ set brings students together for an evening of music.</p>
+            <a href="#events">Read story <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article id="technology" class="story-card">
+          <img
+            src="assets/campus-technology.png"
+            alt="Technology classroom with computers and a presenter"
+          >
+          <div class="story-copy">
+            <p class="section-label">TECHNOLOGY</p>
+            <h3>Learning continues in the computer lab</h3>
+            <p>Students explore digital tools in a hands-on classroom setting.</p>
+            <a href="#technology">Read story <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Chitkara Campus News · Student news portal demonstration</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
