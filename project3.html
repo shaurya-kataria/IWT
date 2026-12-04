@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #e6f2ff;
+        }
+       h1 {
+            text-align: center;
+            color: #0059b3;
+        }
+        form {
+            background-color: white;
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid #80bfff;
+            border-radius: 10px;
+        }
+        label {
+            color: #004080;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #80bfff;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+        button {
+            background-color: #0073e6;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #004d99;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form>
+        <label>Full Name:</label>
+        <input type="text" name="name"
+        placeholder="Enter your name"
+        required minlength="3" maxlength="30"
+        pattern="[A-Za-z ]+">
+        <br><br>
+        <label>Email:</label>
+        <input type="email" name="email"
+        placeholder="Enter your email" required>
+        <br><br>
+        <label>Password:</label>
+        <input type="password" name="password"
+        required minlength="8" maxlength="15">
+        <br><br>
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile"
+        pattern="[0-9]{10}"
+        placeholder="Enter 10 digit number"
+        required>
+        <br><br>
+        <label>Age:</label>
+        <input type="number" name="age"
+        min="16" max="30" required>
+        <br><br>
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+        <label>Gender:</label><br>
+        <input type="radio" name="gender"
+        value="Male" required> Male
+        <input type="radio" name="gender"
+        value="Female"> Female
+
+        <input type="radio" name="gender"
+        value="Other"> Other
+        <br><br>
+        <label>Course:</label>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>MCA</option>
+        </select>
+        <br><br>
+        <label>Address:</label>
+        <textarea name="address" rows="4"
+        required minlength="10" maxlength="100"></textarea>
+        <br><br>
+        <label>Upload Photo:</label>
+        <input type="file" name="photo"
+        accept="image/*" required>
+        <br><br>
+        <input type="checkbox" required>
+        I agree to the terms and conditions.
+        <br><br>
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>
+
