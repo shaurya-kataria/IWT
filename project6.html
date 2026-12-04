@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            color: #333;
+            margin: 20px;
+        }
+
+        /* Element Selector */
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 70%;
+            border: 2px solid lightblue;
+        }
+
+        /* ID Selector */
+        #student-name {
+            color: purple;
+            font-size: 28px;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid green;
+            padding: 8px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        /* Combined Selector */
+        h2, h3 {
+            color: darkgreen;
+        }
+
+        /* Specificity Example */
+        p {
+            color: black;
+        }
+
+        .highlight {
+            color: orange;
+        }
+
+        #special {
+            color: red;
+        }
+
+        /* Attribute Selector */
+        a[target="_blank"] {
+            color: blue;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Student Profile</h1>
+
+    <div class="profile">
+
+        <h2 id="student-name">Student Name: Shaurya</h2>
+
+        <h3>About Me</h3>
+
+        <p>
+            Hello! I am a college student learning HTML and CSS.
+            I enjoy learning new technologies and programming.
+        </p>
+
+        <h3>My Hobbies</h3>
+
+        <p class="highlight">
+            My hobbies are reading, listening to music and coding.
+        </p>
+
+        <h3>Specificity Example</h3>
+
+        <p class="highlight" id="special">
+            This paragraph demonstrates CSS specificity.
+        </p>
+
+        <h3>My Email</h3>
+
+        <input type="email" placeholder="Enter your email">
+
+        <h3>My College</h3>
+
+        <p>
+            I am studying at Chitkara University.
+        </p>
+
+        <a href="https://www.chitkara.edu.in/" target="_blank">
+            Visit College Website
+        </a>
+
+        <br><br>
+
+        <button>Contact Me</button>
+
+    </div>
+
+</body>
+</html>
