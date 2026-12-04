@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everyday Watch</title>
+  <link rel="stylesheet" href="watch.css">
+  <style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem;
+  color: #202d3d;
+  background: #f3f5f7;
+  font: 1rem/1.5 Arial, Helvetica, sans-serif;
+}
+
+.store {
+  width: min(100%, 58rem);
+  margin: 2rem auto;
+}
+
+.store > h1 {
+  margin: 0 0 1.5rem;
+  text-align: center;
+  color: #1c5d80;
+}
+
+.product-card {
+  width: min(100%, 22rem);
+  min-height: 32rem;
+  margin: 1rem auto;
+  padding: 1.25rem;
+  border: 1px solid #d9e0e7;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 0.7rem 1.5rem rgb(24 40 59 / 8%);
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+  border: 1px solid #e2e8ef;
+  border-radius: 0.7rem;
+  background: #e8eff6;
+}
+
+.category {
+  margin: 1.2rem 0 0.3rem;
+  color: #66798d;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.product-card h2 {
+  margin: 0.3rem 0;
+  font-size: 1.4rem;
+}
+
+.description {
+  color: #536579;
+}
+
+.purchase-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.price {
+  font-size: 1.25rem;
+}
+
+button {
+  padding: 0.7rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  color: #fff;
+  background: #1c5d80;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #164965;
+}
+
+@media (max-width: 36rem) {
+  body {
+    padding: 1rem;
+  }
+
+  .product-card {
+    margin: 0 auto;
+  }
+}
+  </style>
+</head>
+<body>
+  <main class="store">
+    <h1>Featured Product</h1>
+
+    <article class="product-card">
+      <img
+        class="product-image"
+        src="assets/watch.jpg"
+        alt="Close-up of a Fossil wristwatch"
+      >
+
+      <p class="category">SMART ACCESSORIES</p>
+      <h2>Everyday Watch</h2>
+      <p class="description">
+        A classic design for daily plans and weekend walks.
+      </p>
+
+      <div class="purchase-row">
+        <strong class="price">₹2,499</strong>
+        <button type="button">View details</button>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
