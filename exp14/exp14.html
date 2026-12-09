@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: lightyellow;
+            color: black;
+        }
+
+        header {
+            background-color: darkred;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+
+        nav {
+            background-color: brown;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .banner {
+            width: 100%;
+            background-color: orange;
+            color: black;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .banner h2 {
+            font-size: 32px;
+            margin-top: 0;
+        }
+
+        .container {
+            width: 100%;
+            padding: 25px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: darkred;
+            font-size: 30px;
+            margin: 20px 0;
+        }
+
+        .food-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            align-items: stretch;
+            gap: 20px;
+            width: 100%;
+        }
+
+        .food-card {
+            background-color: white;
+            width: calc(25% - 15px);
+            min-width: 220px;
+            padding: 20px;
+            border: 2px solid orange;
+            border-radius: 12px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .food-image {
+            background-color: lightyellow;
+            height: 160px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 65px;
+            border-radius: 10px;
+        }
+
+        .food-card h3 {
+            color: darkred;
+            font-size: 22px;
+        }
+
+        .food-card p {
+            line-height: 1.6;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .category {
+            background-color: white;
+            padding: 25px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+
+        .offer {
+            background-color: orange;
+            padding: 25px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        footer {
+            background-color: darkred;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 900px) {
+            .food-card {
+                width: calc(50% - 15px);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .food-card {
+                width: 100%;
+            }
+
+            .banner h2 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>FOOD CORNER</h1>
+        <p>Fresh Food | Great Taste | Happy Moments</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#pizza">Pizza</a>
+        <a href="#burger">Burgers</a>
+        <a href="#drinks">Drinks</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner" id="home">
+        <h2>Welcome to Food Corner</h2>
+        <p>Enjoy delicious food prepared with fresh ingredients.</p>
+        <h3>Good Food, Great Mood!</h3>
+    </section>
+
+    <div class="container">
+
+        <!-- Pizza Section -->
+        <section id="pizza">
+
+            <h2 class="section-title">Our Pizza Menu</h2>
+
+            <div class="food-container">
+
+                <div class="food-card">
+                    <div class="food-image">🍕</div>
+                    <h3>Margherita Pizza</h3>
+                    <p>Classic pizza with cheese, tomato and fresh herbs.</p>
+                    <p class="price">₹199</p>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">🍕</div>
+                    <h3>Farmhouse Pizza</h3>
+                    <p>Loaded with capsicum, onion, corn and cheese.</p>
+                    <p class="price">₹299</p>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">🍕</div>
+                    <h3>Cheese Pizza</h3>
+                    <p>Delicious pizza with extra cheese and creamy topping.</p>
+                    <p class="price">₹249</p>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">🍕</div>
+                    <h3>Veg Supreme</h3>
+                    <p>A combination of fresh vegetables and tasty sauces.</p>
+                    <p class="price">₹349</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Burger Section -->
+        <section id="burger">
+
+            <h2 class="section-title">Our Burger Menu</h2>
+
+            <div class="food-container">
+
+                <div class="food-card">
+                    <div class="food-image">🍔</div>
+                    <h3>Classic Burger</h3>
+                    <p>Classic burger with fresh vegetables and sauce.</p>
+                    <p class="price">₹99</p>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">🍔</div>
+                    <h3>Cheese Burger</h3>
+                    <p>Cheese-filled burger with a delicious crispy patty.</p>
+                    <p class="price">₹149</p>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">🍔</div>
+                    <h3>Veg Burger</h3>
+                    <p>Vegetable patty with lettuce and special sauce.</p>
+                    <p class="price">₹129</p>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">🍔</div>
+                    <h3>Double Burger</h3>
+                    <p>Double patty burger with cheese and extra toppings.</p>
+                    <p class="price">₹199</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Drinks Section -->
+        <section id="drinks">
+
+            <h2 class="section-title">Beverages</h2>
+
+            <div class="food-container">
+
+                <div class="food-card">
+                    <div class="food-image">🥤</div>
+                    <h3>Cold Drink</h3>
+                    <p>Refreshing chilled soft drink.</p>
+                    <p class="price">₹50</p>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">☕</div>
+                    <h3>Coffee</h3>
+                    <p>Hot and freshly prepared coffee.</p>
+                    <p class="price">₹80</p>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">🍹</div>
+                    <h3>Fresh Juice</h3>
+                    <p>Fresh fruit juice with natural flavour.</p>
+                    <p class="price">₹90</p>
+                </div>
+
+                <div class="food-card">
+                    <div class="food-image">🥛</div>
+                    <h3>Milkshake</h3>
+                    <p>Cold and creamy chocolate milkshake.</p>
+                    <p class="price">₹120</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Special Offer -->
+        <section class="offer">
+            <h2>Special Weekend Offer!</h2>
+            <p>Enjoy delicious food with your friends and family.</p>
+            <h3>Order More – Enjoy More!</h3>
+        </section>
+
+        <!-- About -->
+        <section class="category">
+            <h2>About Our Restaurant</h2>
+            <p>
+                Food Corner offers delicious food, fresh ingredients and
+                a comfortable dining experience. Our menu includes pizzas,
+                burgers, beverages and many more tasty items.
+                We believe in quality food and customer satisfaction.
+            </p>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h2>Food Corner</h2>
+        <p>Fresh Food | Quality | Customer Satisfaction</p>
+        <p>Contact: 9876543210</p>
+       
+    </footer>
+
+</body>
+</html>
