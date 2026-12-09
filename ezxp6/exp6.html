@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <header>
+        <h1 align="center">Student Registration Portal</h1>
+        <p align="center">Please fill in your details to register.</p>
+    </header>
+    <form>
+        <fieldset>
+            <legend>Student Information</legend>
+
+            <!-- Text Fields -->
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required>
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter phone number">
+            <br><br>
+<img src="osp.PNG" width="500" length="400" align="right"></img>
+            <!-- Password Field -->
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"
+                   placeholder="Create password" required>
+            <br><br>
+
+            <!-- Radio Buttons -->
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+            <br><br>
+
+            <!-- Dropdown List -->
+            <label for="course">Select Course:</label>
+            <select id="course" name="course" required>
+                <option value="">--Choose Course--</option>
+                <option value="CSE">B.Tech CSE</option>
+                <option value="IT">B.Tech IT</option>
+                <option value="ECE">B.Tech ECE</option>
+                <option value="BCA">BCA</option>
+            </select>
+            <br><br>
+
+            <!-- Checkboxes -->
+            <label>Hobbies:</label>
+            <input type="checkbox" id="coding" name="hobbies" value="Coding">
+            <label for="coding">Coding</label>
+
+            <input type="checkbox" id="sports" name="hobbies" value="Sports">
+            <label for="sports">Sports</label>
+
+            <input type="checkbox" id="music" name="hobbies" value="Music">
+            <label for="music">Music</label>
+            <br><br>
+
+            <!-- Text Area -->
+            <label for="address">Address:</label>
+            <br>
+            <textarea id="address" name="address"
+                      rows="4" cols="40"
+                      placeholder="Enter your address"></textarea>
+            <br><br>
+
+            <!-- Buttons -->
+            <button type="submit">Register</button>
+            <button type="reset">Clear Form</button>
+
+        </fieldset>
+    </form>
+
+
+
+</body>
+</html>
