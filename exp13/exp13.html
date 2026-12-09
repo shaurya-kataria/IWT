@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products and Services</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: steelblue;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        .banner {
+            background-color: lightblue;
+            text-align: center;
+            padding: 35px;
+            width: 100%;
+        }
+
+        .container {
+            width: 100%;
+            padding: 25px;
+        }
+
+        .heading {
+            text-align: center;
+            color: navy;
+            margin-bottom: 25px;
+        }
+
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 100%;
+        }
+
+        .product-card {
+            background-color: white;
+            border: 2px solid gray;
+            padding: 20px;
+            margin: 0;
+            width: calc(25% - 15px);
+            height: 330px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .product-card h2 {
+            color: navy;
+        }
+
+        .product-card p {
+            line-height: 1.6;
+        }
+
+        .product-image {
+            background-color: lightblue;
+            height: 120px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 45px;
+            border: 1px solid steelblue;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .about {
+            background-color: white;
+            padding: 25px;
+            margin-top: 25px;
+            border: 2px solid gray;
+            width: 100%;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 900px) {
+            .product-card {
+                width: calc(50% - 10px);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .product-card {
+                width: 100%;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>PRODUCTS & SERVICES</h1>
+        <p>Explore Our Products and Services</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Services</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="banner">
+        <h1>Welcome to Our Store</h1>
+        <p>Discover quality products and reliable services at one place.</p>
+    </div>
+
+    <div class="container">
+
+        <h1 class="heading">Our Products</h1>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <div class="product-image">📱</div>
+                <h2>Smartphone</h2>
+                <p>Modern smartphone with advanced features and stylish design.</p>
+                <p class="price">₹15,000</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">💻</div>
+                <h2>Laptop</h2>
+                <p>Powerful laptop for students, work and entertainment.</p>
+                <p class="price">₹45,000</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <h2>Headphones</h2>
+                <p>Enjoy clear sound and comfortable listening experience.</p>
+                <p class="price">₹2,000</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">⌚</div>
+                <h2>Smart Watch</h2>
+                <p>Stylish smartwatch with useful everyday features.</p>
+                <p class="price">₹3,500</p>
+            </div>
+
+        </div>
+
+        <h1 class="heading" style="margin-top: 40px;">Our Services</h1>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <div class="product-image">🔧</div>
+                <h2>Repair Service</h2>
+                <p>Reliable repair and maintenance for electronic devices.</p>
+                <p class="price">Starting ₹500</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🚚</div>
+                <h2>Home Delivery</h2>
+                <p>Convenient delivery of products directly to your home.</p>
+                <p class="price">Free Delivery</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">💬</div>
+                <h2>Customer Support</h2>
+                <p>Friendly support to help with your questions and problems.</p>
+                <p class="price">24/7 Support</p>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🛡️</div>
+                <h2>Warranty</h2>
+                <p>Warranty support for selected products.</p>
+                <p class="price">Up to 1 Year</p>
+            </div>
+
+        </div>
+
+        <div class="about">
+            <h2>About Our Store</h2>
+            <p>
+                We provide quality products and useful services to our customers.
+                Our goal is to offer a convenient shopping experience,
+                reliable products and excellent customer support.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <h3>Products & Services Store</h3>
+        <p>Quality Products | Reliable Services | Customer Satisfaction</p>
+        
+    </footer>
+
+</body>
+</html>
