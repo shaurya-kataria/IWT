@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Webpage</title>
+</head>
+
+<body>
+<img src="CUU.PNG" width="300" length="200" align="right"></img>
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to our college webpage</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#about">About</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#registration">Registration</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Our College</h2>
+
+            
+
+            <p>Our college provides quality education
+               and helps students learn new skills.</p>
+        </section>
+<img src="feess.PNG" width="400" length="300" align="right"></img>
+        <section id="courses">
+            <h2>Available Courses</h2>
+
+            <ul>
+                <li>B.Tech Computer Science</li>
+                <li>Bachelor of Computer Applications</li>
+                <li>Bachelor of Business Administration</li>
+            </ul>
+        </section>
+
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="get">
+
+                <p>
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name"
+                           name="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email"
+                           name="email" required>
+                </p>
+
+                <p>
+                    <label for="course">Select Course:</label>
+                    <select id="course" name="course" required>
+                        <option value="">Choose a course</option>
+                        <option value="btech">B.Tech CSE</option>
+                        <option value="bca">BCA</option>
+                        <option value="bba">BBA</option>
+                    </select>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="agree"
+                           name="agree" required>
+                    <label for="agree">
+                        I agree to the registration details.
+                    </label>
+                </p>
+
+                <button type="submit">Register</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: college@example.com</p>
+        </section>
+
+    </main>
+
+    <footer>
+        
+    </footer>
+
+</body>
+</html>
