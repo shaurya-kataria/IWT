@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demonstration</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            color: black;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 35px;
+            margin: 0 0 10px;
+        }
+
+        nav {
+            background-color: blue;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 25px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: navy;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 100%;
+        }
+
+        .card {
+            flex: 1 1 250px;
+            background-color: white;
+            padding: 25px;
+            border: 1px solid gray;
+            border-radius: 10px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .card h2 {
+            color: navy;
+            font-size: 23px;
+        }
+
+        .card p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .demo-section {
+            background-color: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-left: 5px solid blue;
+            border-radius: 8px;
+        }
+
+        .demo-section h2 {
+            color: navy;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>CSS Styling Demonstration</h1>
+        <p>Exploring Inline, Internal and External CSS</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About CSS</a>
+        <a href="#">Examples</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <h2 class="section-title">Types of CSS</h2>
+
+        <!-- Cards -->
+        <div class="cards">
+
+            <!-- Inline CSS -->
+            <div class="card">
+                <h2>Inline CSS</h2>
+
+                <p style="color: red; font-size: 20px; font-weight: bold;">
+                    This text uses Inline CSS.
+                </p>
+
+                <p>
+                    Inline CSS is applied directly inside an HTML element
+                    using the style attribute.
+                </p>
+            </div>
+
+            <!-- Internal CSS -->
+            <div class="card">
+                <h2>Internal CSS</h2>
+
+                <p>
+                    Internal CSS is written inside the style tag
+                    in the head section of an HTML document.
+                </p>
+
+                <p>
+                    It is useful for styling a single webpage.
+                </p>
+            </div>
+
+            <!-- External CSS -->
+            <div class="card">
+                <h2>External CSS</h2>
+
+                <p>
+                    External CSS is written in a separate CSS file
+                    and linked with the HTML webpage.
+                </p>
+
+                <p>
+                    It helps maintain the same design on multiple webpages.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Selectors Section -->
+        <div class="demo-section">
+            <h2>CSS Selectors and Typography</h2>
+
+            <p class="highlight">
+                CSS is used to change colors, fonts, spacing,
+                alignment and the overall appearance of a webpage.
+            </p>
+
+            <p>
+                CSS units like px, %, em and rem help define sizes
+                           and dimensions of webpage elements.
+            </p>
+        </div>
+
+        <!-- Text Styling -->
+        <div class="demo-section">
+            <h2>Basic Text Styling</h2>
+
+            <p style="font-size: 18px; color: blue;">
+                This text demonstrates font size and text color.
+            </p>
+
+            <p>
+                <b>Bold Text</b> |
+                <i>Italic Text</i> |
+                <u>Underlined Text</u>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>CSS Practical | Introduction to Web Technologies</p>
+    </footer>
+
+</body>
+</html>
