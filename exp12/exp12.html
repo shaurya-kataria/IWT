@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            color: black;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: steelblue;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 25px;
+            font-weight: bold;
+        }
+
+        .main {
+            display: grid;
+            grid-template-columns: 30% 70%;
+            min-height: 650px;
+        }
+
+        .sidebar {
+            background-color: lightblue;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .sidebar h2 {
+            color: navy;
+        }
+
+        .profile-img {
+            background-color: navy;
+            color: white;
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .content {
+            padding: 25px;
+            background-color: white;
+        }
+
+        .section {
+            background-color: aliceblue;
+            padding: 20px;
+            margin-bottom: 18px;
+            border-left: 5px solid steelblue;
+        }
+
+        .section h2 {
+            color: navy;
+            margin-top: 0;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .skill {
+            background-color: lightblue;
+            padding: 20px 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .hobbies {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hobby {
+            background-color: lightblue;
+            padding: 18px;
+            flex: 1;
+            text-align: center;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 750px) {
+            .main {
+                grid-template-columns: 1fr;
+            }
+
+            .skills {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>MY STUDENT PROFILE</h1>
+    <p>Welcome to My Personal Website</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="main">
+
+    <!-- Left Sidebar -->
+    <aside class="sidebar" id="home">
+
+        <div class="profile-img">LK</div>
+
+        <h2 id="student-name">Love Kukreja</h2>
+
+        <h3>Computer Science Student</h3>
+
+        <hr>
+
+        <h3>Personal Details</h3>
+
+        <p><b>University:</b></p>
+        <p>Chitkara University, Punjab</p>
+
+        <p><b>Course:</b></p>
+        <p>B.Tech CSE</p>
+
+        <p><b>Semester:</b></p>
+        <p>First Semester</p>
+
+        <p><b>Department:</b></p>
+        <p>Computer Science</p>
+
+        <hr>
+
+        <h3>My Interests</h3>
+        <p>Technology</p>
+        <p>Programming</p>
+        <p>Web Development</p>
+
+    </aside>
+
+    <!-- Right Main Content -->
+    <main class="content">
+
+        <section class="section" id="about">
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is Love Kukreja. I am a B.Tech Computer
+                Science Engineering student at Chitkara University,
+                Punjab. I am interested in learning programming,
+                developing websites and exploring new technologies.
+                I always try to improve my knowledge and technical skills.
+            </p>
+        </section>
+
+        <section class="section" id="education">
+            <h2>My Education</h2>
+            <p><b>University:</b> Chitkara University</p>
+            <p><b>Degree:</b> Bachelor of Technology</p>
+            <p><b>Branch:</b> Computer Science Engineering</p>
+            <p><b>Current Semester:</b> First Semester</p>
+        </section>
+
+        <section class="section" id="skills">
+            <h2>My Technical Skills</h2>
+
+            <div class="skills">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">C Programming</div>
+                <div class="skill">MS Excel</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>My Hobbies</h2>
+
+            <div class="hobbies">
+                <div class="hobby">Badminton</div>
+                <div class="hobby">Gym</div>
+                <div class="hobby">Reading Books</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>My Career Goals</h2>
+            <p>
+                My goal is to become a skilled software professional.
+                I want to improve my programming knowledge, learn
+                advanced technologies, build useful projects and
+                develop problem-solving skills.
+            </p>
+        </section>
+
+        <section class="section" id="contact">
+            <h2>Contact Information</h2>
+
+            <p><b>Name:</b> Love Kukreja</p>
+            <p><b>University:</b> Chitkara University</p>
+
+            <label for="message">Your Message:</label>
+            <br><br>
+
+            <input type="text" id="message"
+                   placeholder="Enter your message">
+
+            <button type="button">Submit</button>
+        </section>
+
+    </main>
+
+</div>
+
+<footer>
+    <p>My Student Profile | Chitkara University</p>
+    <p>Designed using HTML5 and CSS3</p>
+</footer>
+
+</body>
+</html>
