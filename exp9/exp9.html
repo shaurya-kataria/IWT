@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>B.E. CSE Student Portal</title>
+</head>
+<body>
+    <header>
+        <h1 align="center">B.E. CSE Student Portal</h1>
+        <p align="center"><b>Chitkara University, Punjab</b></p>
+    </header>
+
+    <nav>
+        <p align="center">
+            <a href="#about">About</a> |
+            <a href="#subjects">Subjects</a> |
+            <a href="#login">Login</a> |
+            <a href="#feedback">Feedback</a> |
+            <a href="#contact">Contact</a>
+        </p>
+    </nav>
+    <hr>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>B.E. CSE is a four-year programme at Chitkara University.</p>
+        <button type="button">Download Syllabus</button>
+        <button type="button">View Timetable</button>
+    </section>
+    <hr>
+
+    <section id="subjects">
+        <h2>First Semester Subjects</h2>
+        <table border="1" width="100%" cellpadding="5">
+            <tr>
+                <th>Code</th>
+                <th>Subject</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>26CSE0105</td>
+                <td>Structured Programming Concepts</td>
+                <td>Basics of C programming</td>
+            </tr>
+            <tr>
+                <td>26CSE0107</td>
+                <td>Fundamentals of Computer Science</td>
+                <td>Computers and basic computing concepts</td>
+            </tr>
+            <tr>
+                <td>26CSE0106</td>
+                <td>Introduction to Web Technologies</td>
+                <td>Creating web pages using HTML5</td>
+            </tr>
+        </table>
+    </section>
+    <hr>
+
+    <section id="login">
+        <h2>Student Login</h2>
+        <table width="100%">
+            <tr>
+                <td>
+                    <form action="#" method="post">
+                        <label for="roll">Roll No.:</label>
+                        <input type="text" id="roll" name="roll" size="40" required><br><br>
+                        <label for="pass">Password:</label>
+                        <input type="password" id="pass" name="pass" size="40" required><br><br>
+                        <button type="submit">Login</button>
+                        <button type="reset">Clear</button>
+                    </form>
+                </td>
+                <td align="right">
+                    <img src="student.png" alt="Student login icon" width="180" height="140">
+                </td>
+            </tr>
+        </table>
+        <p><b>Error:</b> Invalid roll number or password.</p>
+    </section>
+    <hr>
+
+    <section id="feedback">
+        <h2>Feedback</h2>
+        <form action="#" method="post">
+            <label for="msg">Your feedback:</label><br>
+            <textarea id="msg" name="msg" rows="5" cols="70" required></textarea><br><br>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+        <p><b>Success:</b> Thank you! Your feedback has been submitted.</p>
+    </section>
+    <hr>
+
+    <footer id="contact">
+        <h2>Contact</h2>
+        <p>For more information, visit the <a href="https://www.chitkara.edu.in">Chitkara University website</a>.</p>
+        <p align="center"><a href="#about">Back to Top</a></p>
+    </footer>
+</body>
+</html>
